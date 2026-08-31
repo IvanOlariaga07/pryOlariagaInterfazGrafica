@@ -142,7 +142,7 @@
             // 
             // btnAlmacenar
             // 
-            btnAlmacenar.Location = new Point(133, 296);
+            btnAlmacenar.Location = new Point(153, 297);
             btnAlmacenar.Name = "btnAlmacenar";
             btnAlmacenar.Size = new Size(109, 35);
             btnAlmacenar.TabIndex = 14;

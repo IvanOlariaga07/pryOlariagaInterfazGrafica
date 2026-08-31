@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            txtApellido = new TextBox();
-            txtNombre = new TextBox();
+            txtNum2 = new TextBox();
+            txtNum1 = new TextBox();
             lblNum2 = new Label();
             lblNum1 = new Label();
             label1 = new Label();
@@ -41,23 +41,23 @@
             txtResultado = new TextBox();
             SuspendLayout();
             // 
-            // txtApellido
+            // txtNum2
             // 
-            txtApellido.BackColor = SystemColors.InactiveCaption;
-            txtApellido.Location = new Point(128, 106);
-            txtApellido.Name = "txtApellido";
-            txtApellido.Size = new Size(100, 23);
-            txtApellido.TabIndex = 26;
+            txtNum2.BackColor = SystemColors.InactiveCaption;
+            txtNum2.Location = new Point(128, 106);
+            txtNum2.Name = "txtNum2";
+            txtNum2.Size = new Size(100, 23);
+            txtNum2.TabIndex = 26;
             // 
-            // txtNombre
+            // txtNum1
             // 
-            txtNombre.BackColor = SystemColors.GradientInactiveCaption;
-            txtNombre.ForeColor = SystemColors.InfoText;
-            txtNombre.Location = new Point(128, 64);
-            txtNombre.Name = "txtNombre";
-            txtNombre.Size = new Size(100, 23);
-            txtNombre.TabIndex = 25;
-            txtNombre.TextChanged += txtNombre_TextChanged;
+            txtNum1.BackColor = SystemColors.GradientInactiveCaption;
+            txtNum1.ForeColor = SystemColors.InfoText;
+            txtNum1.Location = new Point(128, 64);
+            txtNum1.Name = "txtNum1";
+            txtNum1.Size = new Size(100, 23);
+            txtNum1.TabIndex = 25;
+            txtNum1.TextChanged += txtNombre_TextChanged;
             // 
             // lblNum2
             // 
@@ -86,31 +86,33 @@
             label1.Font = new Font("MS Gothic", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.Location = new Point(76, 24);
             label1.Name = "label1";
-            label1.Size = new Size(120, 21);
+            label1.Size = new Size(131, 21);
             label1.TabIndex = 30;
-            label1.Text = "CALCULATOR";
+            label1.Text = "CALCULADORA";
+            label1.Click += label1_Click;
             // 
             // btnSumar
             // 
             btnSumar.Location = new Point(76, 169);
             btnSumar.Name = "btnSumar";
-            btnSumar.Size = new Size(27, 23);
+            btnSumar.Size = new Size(33, 23);
             btnSumar.TabIndex = 31;
             btnSumar.Text = "+";
             btnSumar.UseVisualStyleBackColor = true;
+            btnSumar.Click += btnSumar_Click;
             // 
             // btnRestar
             // 
             btnRestar.Location = new Point(112, 169);
             btnRestar.Name = "btnRestar";
-            btnRestar.Size = new Size(23, 23);
+            btnRestar.Size = new Size(30, 23);
             btnRestar.TabIndex = 32;
             btnRestar.Text = "-";
             btnRestar.UseVisualStyleBackColor = true;
             // 
             // btnMultiplicar
             // 
-            btnMultiplicar.Location = new Point(175, 169);
+            btnMultiplicar.Location = new Point(182, 169);
             btnMultiplicar.Name = "btnMultiplicar";
             btnMultiplicar.Size = new Size(30, 23);
             btnMultiplicar.TabIndex = 33;
@@ -119,7 +121,7 @@
             // 
             // btnDividir
             // 
-            btnDividir.Location = new Point(141, 169);
+            btnDividir.Location = new Point(148, 169);
             btnDividir.Name = "btnDividir";
             btnDividir.Size = new Size(28, 23);
             btnDividir.TabIndex = 34;
@@ -156,8 +158,8 @@
             Controls.Add(btnRestar);
             Controls.Add(btnSumar);
             Controls.Add(label1);
-            Controls.Add(txtApellido);
-            Controls.Add(txtNombre);
+            Controls.Add(txtNum2);
+            Controls.Add(txtNum1);
             Controls.Add(lblNum2);
             Controls.Add(lblNum1);
             Name = "frmCalculadora";
@@ -167,8 +169,8 @@
         }
 
         #endregion
-        private TextBox txtApellido;
-        private TextBox txtNombre;
+        private TextBox txtNum2;
+        private TextBox txtNum1;
         private Label lblNum2;
         private Label lblNum1;
         private Label label1;

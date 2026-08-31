@@ -37,6 +37,7 @@
             lblApellido = new Label();
             lblNombre = new Label();
             btnPresentar = new Button();
+            helpProvider1 = new HelpProvider();
             SuspendLayout();
             // 
             // txtCarrera
@@ -144,5 +145,6 @@
         private Label lblApellido;
         private Label lblNombre;
         private Button btnPresentar;
+        private HelpProvider helpProvider1;
     }
 }
