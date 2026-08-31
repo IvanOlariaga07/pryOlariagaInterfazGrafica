@@ -109,19 +109,21 @@
             btnRestar.TabIndex = 32;
             btnRestar.Text = "-";
             btnRestar.UseVisualStyleBackColor = true;
+            btnRestar.Click += btnRestar_Click;
             // 
             // btnMultiplicar
             // 
-            btnMultiplicar.Location = new Point(182, 169);
+            btnMultiplicar.Location = new Point(148, 169);
             btnMultiplicar.Name = "btnMultiplicar";
             btnMultiplicar.Size = new Size(30, 23);
             btnMultiplicar.TabIndex = 33;
             btnMultiplicar.Text = "x";
             btnMultiplicar.UseVisualStyleBackColor = true;
+            btnMultiplicar.Click += btnMultiplicar_Click;
             // 
             // btnDividir
             // 
-            btnDividir.Location = new Point(148, 169);
+            btnDividir.Location = new Point(184, 169);
             btnDividir.Name = "btnDividir";
             btnDividir.Size = new Size(28, 23);
             btnDividir.TabIndex = 34;
